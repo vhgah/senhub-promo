@@ -12,7 +12,7 @@ export const MediaPlaceholder: React.FC<{
     borderRadius: 24,
     width: "100%",
     height: "100%",
-    objectFit: "cover" as const,
+    objectFit: "contain" as const,
     boxShadow: `0 40px 80px -20px rgba(0,0,0,0.6), 0 0 0 1px ${accent}40`,
   };
 

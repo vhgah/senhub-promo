@@ -78,7 +78,7 @@ export const FeatureScene: React.FC<{
         style={{
           ...media,
           flex: 1,
-          height: 620,
+          aspectRatio: "16 / 9",
           maxWidth: 760,
         }}
       >
