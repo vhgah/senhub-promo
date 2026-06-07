@@ -1,0 +1,17 @@
+{
+  "name": "senhub-promo",
+  "version": "1.0.0",
+  "description": "SenHub AI Print on Demand - promo video (Remotion)",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts SenHubPromo out/senhub-promo.mp4 --concurrency=1",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.473",
+    "@remotion/google-fonts": "4.0.473",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.473"
+  }
+}
